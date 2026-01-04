@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoLocal</title>
+</head>
+<body>
+    <h3>Create New Listing</h3>
+    <form method="POST" action="/listings">
+        <input type="text" name="listing[title]" placeholder="Enter Title" required> 
+        <br><br>
+        <input type="text" name="listing[promotionalTags]" placeholder="Enter PromotionalTags"> 
+        <br><br>
+        <input type="text" name="listing[Location]" placeholder="Enter Location"> 
+        <br><br>
+        <input type="text" name="listing[Specifications]" placeholder="Enter Specification"> 
+        <br><br>
+        <input type="number" name="listing[mobileNo]" placeholder="Enter Your Mobile Number" required> 
+        <br><br>
+        <input type="text" name="listing[Category]" placeholder="Enter Category" required> 
+        <br><br>
+        <button>Add</button>
+    </form>
+</body>
+</html>
